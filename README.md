@@ -1,3 +1,4 @@
+
 # Photo Feed
 
 A full-stack photo feed where users can upload an image with a caption and browse posts.
@@ -92,3 +93,6 @@ GitHub stores the source code; it does not by itself run this full-stack app. A 
 4. **Vercel** (or another static host) for the `frontend` app. Set the root directory to `frontend`, the build command to `npm run build`, the output directory to `dist`, and `VITE_API_URL` to the deployed API URL. Redeploy after setting or changing this variable.
 
 After deployment, test both loading the feed and uploading an image. Add the live demo and source repository links to your portfolio or resume. You can also add screenshots or a short demo video to this README once you have them.
+
+# Mern-photo-sharing-app
+
